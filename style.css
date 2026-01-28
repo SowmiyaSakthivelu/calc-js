@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-wrap: pretty;
+    /* border: 1px solid red; */
+}
+
+:root {
+    --primaryColor: #2D5016;
+    --secondaryColor: #6B8E23;
+    --tertiaryColor: #212529;
+    --darkColor: #000000;
+    --lightColor: #ffff;
+    --regularFont: 1.6rem;
+    --headingFont: 2.5rem;
+    --ffPrimary: "Inter", sans-serif;
+    --ffSecondary: "JetBrains Mono", monospace;
+
+
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #ffff;
+    font-family: var(--ffPrimary);
+    color: var(--darkColor);
+    font-size: var(--regularFont);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    font-optical-sizing: auto;
+}
+
+h1,
+h2,
+h3,
+h4,
+h6,
+p {
+    text-wrap: balance;
+}
+
+input,
+textarea,
+button {
+    font-family: inherit;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.calculator {
+    padding: 3rem;
+    /* background-color: #1e1e1e; */
+}
+
+.calculatorContainer {
+    max-width: 500px;
+    margin: auto;
+    /* background-color: #1e1e1e; */
+}
+
+.calculatorBody {
+    display: grid;
+    grid-template-columns: 1fr;
+    
+}
+
+.calculatorBlock {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e4e4e4;
+    padding: 3rem 0rem;
+    border-radius: 10px;
+}
+.calculatorBox{
+    width:80%;
+    height: auto;
+}
+.calculatorBox h1 {
+    font-family: var(--ffPrimary);
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    color: var(--darkColor);
+    margin-bottom: 1rem;
+}
+.contactFormContainer{
+    width: 100%;
+    height: auto;
+}
+.contactFormContainer form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+    /* margin-top: 3rem; */
+}
+.contactFormContainer input,
+.contactFormContainer select
+{
+    width: 100%;
+    padding: 1.2rem 1.5rem;
+    border: 2px solid #eaf2f5;
+    border-radius: 2px;
+    font-family: var(--ffSecondary);
+    font-size: 1.5rem;
+    outline: none;
+    color: var(--tertiaryColor);
+    /* margin-right: 1.5rem; */
+}
+.contactFormContainer input:focus{
+    border: 2px solid #000000;
+}
+.contactFormContainer select:focus{
+    border: 2px solid #000000;
+}
+.contactFormContainer button{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: 0.2s;
+    font-family: var(--ffSecondary);
+}
+.contactFormContainer button:hover {
+    background: rgb(149, 169, 196);
+}
+
+.contactFormContainer h2{
+    font-family: var(--ffSecondary);
+    font-size: 1.8rem;
+    color: var(--darkColor);
+    font-weight: 500;
+    margin-top: 1rem;
+}

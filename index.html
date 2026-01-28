@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--title-->
+    <title>Calculator</title>
+    <!--css -->
+    <link rel="stylesheet" href="./style.css">
+    <!--Font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awsome CND Link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header></header>
+    <main>
+        <section class="calculator">
+            <div class="calculatorContainer">
+                <div class="calculatorBody">
+                    <div class="calculatorBlock">
+                        <div class="calculatorBox">
+                            <h1>CALCULATOR</h1>
+                            <div class="contactFormContainer">
+                                <form onsubmit="event.preventDefault(); calculate();">
+                                    <div class="formGroup">
+                                        <label for="num1"></label>
+                                        <input type="number" id="num1" name="num1" placeholder="num1">
+                                    </div>
+                                    <div class="formGroup">
+                                        <label for="num2"></label>
+                                        <input type="number" id="num2" name="num2" placeholder="num2">
+                                    </div>
+                                    <div class="formGroup">
+                                        <label for="operator"></label>
+                                        <select id="operator">
+                                            <option value="add">Add (+)</option>
+                                            <option value="sub">Subtract (-)</option>
+                                            <option value="mul">Multiply (*)</option>
+                                            <option value="div">Divide (/)</option>
+                                        </select>
+                                    </div>
+                                    <Button onclick="Calculate()">Calculate</Button>
+                                    <h2 id="result">Result:</h2>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer></footer>
+
+    <script src="./script.js"></script>
+    <!-- <form onsubmit="event.preventDefault(); calculate();">
+                                    <div class="formGroup">
+                                        <label for="num1"></label>
+                                        <input type="number" id="num1" name="num1" placeholder="num1">
+                                    </div>
+                                    <div class="formGroup">
+                                        <label for="num2"></label>
+                                        <input type="number" id="num2" name="num2" placeholder="num2">
+                                    </div>
+                                    <div class="formGroup">
+                                        <label for="operator"></label>
+                                        <select name="operator" id="operator" name="operator">
+                                            <option value="add">Add (+)</option>
+                                            <option value="sub">Subtract (-)</option>
+                                            <option value="mul">Multiply (*)</option>
+                                            <option value="div">Divide (/)</option>
+                                        </select>
+                                    </div>
+                                  
+                                    <button type="submit">Calculate</button>
+                                    <div class="formGroup">
+                                        <h2 id="result"> Result:</h2>
+                                    </div>
+                                </form> -->
+</body>
+
+</html>
